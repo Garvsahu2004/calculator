@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cCalculator</title>
+    <link rel="stylesheet" href="calculator.css">
+</head>
+<body>
+    <div class="calculator">
+    <input type="text" id="result" disabled><br><br>
+    <div class="buttons">
+      <input type="submit" value="1" onclick="a()">
+      <input type="submit" value="2" onclick="a()">
+      <input type="submit" value="3" onclick="a()">
+      <input type="submit" value="+" onclick="cal()" class="operator">
+
+      <input type="submit" value="4" onclick="a()">
+      <input type="submit" value="5" onclick="a()">
+      <input type="submit" value="6" onclick="a()">
+      <input type="submit" value="-" onclick="cal()" class="operator">
+
+      <input type="submit" value="7" onclick="a()">
+      <input type="submit" value="8" onclick="a()">
+      <input type="submit" value="9" onclick="a()">
+      <input type="submit" value="*" onclick="cal()" class="operator">
+
+      <input type="submit" value="/" onclick="cal()" class="operator">
+      <input type="submit" value="0" onclick="a()">
+      <input type="submit" value="C" onclick="clr()" class="clear">
+      <input type="submit" value="=" onclick="eq()" class="equal">
+    </div>
+  </div>
+</body>
+<script src="calculator.js"></script>
+</html>
